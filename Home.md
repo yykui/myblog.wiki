@@ -1,0 +1,1 @@
+window.open()被chrome拦截
